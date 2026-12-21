@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skema operasional laundry kiloan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#2d3142;font:16px/1.55 Geist,system-ui,sans-serif}
+main{width:min(1120px,92%);margin:32px auto 64px}header,section{border-top:1px solid #bfc0c0;padding:25px 0}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}a{color:#2e5aa8}
+small,nav{font:500 12px/1.6 'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:#4f5d75}small{color:#bf4520}
+h1,h2{font:400 clamp(36px,5vw,62px)/1.08 'Instrument Serif',Georgia,serif;letter-spacing:-.025em;margin:0 0 14px}
+h2{font-size:clamp(29px,3vw,42px);margin-top:8px}p{margin:6px 0;max-width:80ch;color:#4f5d75}
+svg{width:100%;display:block;margin:0 auto 26px}b,strong{color:#2d3142;font-weight:600}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:42px}article{background:#fff;border:1px solid #bfc0c0;border-radius:6px;padding:20px}
+.row{display:grid;grid-template-columns:1fr 1.6fr 1.4fr;gap:24px;padding:16px 0;border-bottom:1px solid #d9dadd}
+.row:last-child{border:none;padding-bottom:0}.row p{margin:0}.compact{display:none}li{margin-bottom:12px}ol{padding-left:22px}
+@media(max-width:900px){svg,.titles{display:none}.compact{display:block}.grid,.row{grid-template-columns:1fr;gap:12px}nav{letter-spacing:.03em;font-size:11px}main{margin-top:18px}.row p:before{content:attr(data-label) " · ";font-weight:600}}
+@media print{main{width:100%;margin:0}body{font-size:11pt}nav a,.compact{display:none}svg{display:block}.row,article{break-inside:avoid}h2{break-after:avoid}}
+</style></head><body><main>
+<nav>Rancangan operasional / 01 <a href="index.html">Coba dasbor ↗</a></nav>
+<header><h1>Dari penjemputan sampai serah terima</h1>
+<p>Satu nomor pesanan menghubungkan label tas, nota, antrean kerja dan tugas kurir. Pesanan yang dibawa langsung oleh pelanggan mulai di tahap <b>Di outlet</b>.</p></header>
+<svg viewBox="0 0 1120 416" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="skema-laundry-title skema-laundry-desc">
+<title id="skema-laundry-title">Alur laundry kiloan dan antar-jemput</title>
+<desc id="skema-laundry-desc">Pesanan jemput masuk ke outlet untuk ditimbang, diproses dan dicek, lalu diambil atau diantar sampai diterima, dengan opsi penjadwalan ulang saat kurir gagal bertemu pelanggan.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#4f5d75"/></marker></defs>
+<rect width="1120" height="416" fill="#f5f5f5"/>
+<rect x="0" y="0" width="1120" height="112" rx="8" fill="#ececec"/>
+<rect x="0" y="304" width="1120" height="112" rx="8" fill="#ececec"/>
+<g text-anchor="middle" fill="#4f5d75" font-size="12" letter-spacing="1.6" font-family="'Geist Mono',monospace">
+<text x="560" y="48">JADWAL ULANG</text><text x="560" y="144">ALUR UTAMA</text><text x="560" y="352">AKHIR PESANAN</text></g>
+<g text-anchor="middle" font-size="16" fill="#2d3142">
+<text x="560" y="76">Kurir mencatat kendala. Admin menghubungi pelanggan.</text>
+<text x="560" y="380">Sistem menghentikan pengingat operasional.</text></g>
+<line x1="224" y1="208" x2="320" y2="208" stroke="#4f5d75" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="236" y="180" width="72" height="20" fill="#f5f5f5"/><text x="272" y="194" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">DITERIMA</text>
+<line x1="512" y1="208" x2="608" y2="208" stroke="#4f5d75" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="518" y="180" width="84" height="20" fill="#f5f5f5"/><text x="560" y="194" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">MULAI CUCI</text>
+<line x1="800" y1="208" x2="896" y2="208" stroke="#4f5d75" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="810" y="180" width="76" height="20" fill="#f5f5f5"/><text x="848" y="194" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">LOLOS CEK</text>
+<line x1="96" y1="168" x2="96" y2="96" stroke="#4f5d75" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="40" y="122" width="48" height="20" fill="#f5f5f5"/><text x="64" y="136" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">GAGAL</text>
+<line x1="160" y1="96" x2="160" y2="168" stroke="#4f5d75" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="168" y="122" width="92" height="20" fill="#f5f5f5"/><text x="214" y="136" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">JADWAL BARU</text>
+<line x1="960" y1="168" x2="960" y2="96" stroke="#4f5d75" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="904" y="122" width="48" height="20" fill="#f5f5f5"/><text x="928" y="136" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">GAGAL</text>
+<line x1="1024" y1="96" x2="1024" y2="168" stroke="#4f5d75" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<rect x="1032" y="122" width="64" height="20" fill="#f5f5f5"/><text x="1064" y="136" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">KEMBALI</text>
+<line x1="128" y1="248" x2="128" y2="320" stroke="#4f5d75" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="136" y="274" width="48" height="20" fill="#f5f5f5"/><text x="160" y="288" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">BATAL</text>
+<line x1="992" y1="248" x2="992" y2="320" stroke="#4f5d75" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="900" y="274" width="84" height="20" fill="#f5f5f5"/><text x="942" y="288" text-anchor="middle" font-size="11" font-family="'Geist Mono',monospace" fill="#4f5d75">DISERAHKAN</text>
+<g text-anchor="middle"><rect x="32" y="168" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" />
+<text x="128" y="203" fill="#2d3142" font-size="19" font-weight="600">Terjadwal</text>
+<text x="128" y="226" fill="#4f5d75" font-size="14">Jemput ke rumah</text></g>
+<g text-anchor="middle"><rect x="320" y="168" width="192" height="80" rx="8" fill="#f9eae5" stroke="#bf4520" stroke-width="2" />
+<text x="416" y="203" fill="#2d3142" font-size="19" font-weight="600">Di outlet</text>
+<text x="416" y="226" fill="#4f5d75" font-size="14">Timbang & buat nota</text></g>
+<g text-anchor="middle"><rect x="608" y="168" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" />
+<text x="704" y="203" fill="#2d3142" font-size="19" font-weight="600">Diproses</text>
+<text x="704" y="226" fill="#4f5d75" font-size="14">Cuci hingga kemas</text></g>
+<g text-anchor="middle"><rect x="896" y="168" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" />
+<text x="992" y="203" fill="#2d3142" font-size="19" font-weight="600">Siap</text>
+<text x="992" y="226" fill="#4f5d75" font-size="14">Ambil atau antar</text></g>
+<g text-anchor="middle"><rect x="32" y="16" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" stroke-dasharray="5,4"/>
+<text x="128" y="51" fill="#2d3142" font-size="19" font-weight="600">Jemput ulang</text>
+<text x="128" y="74" fill="#4f5d75" font-size="14">Sepakati jam baru</text></g>
+<g text-anchor="middle"><rect x="896" y="16" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" stroke-dasharray="5,4"/>
+<text x="992" y="51" fill="#2d3142" font-size="19" font-weight="600">Antar ulang</text>
+<text x="992" y="74" fill="#4f5d75" font-size="14">Simpan di outlet</text></g>
+<g text-anchor="middle"><rect x="32" y="320" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" />
+<text x="128" y="355" fill="#2d3142" font-size="19" font-weight="600">Dibatalkan</text>
+<text x="128" y="378" fill="#4f5d75" font-size="14">Sebelum dijemput</text></g>
+<g text-anchor="middle"><rect x="896" y="320" width="192" height="80" rx="8" fill="#fff" stroke="#4f5d75" stroke-width="1.3" />
+<text x="992" y="355" fill="#2d3142" font-size="19" font-weight="600">Selesai</text>
+<text x="992" y="378" fill="#4f5d75" font-size="14">Serah terima tercatat</text></g>
+</svg><ol class="compact"><li><b>Terjadwal.</b> Kurir menjemput dan memberi label. Kalau gagal, jadwalkan ulang atau batalkan sebelum tas diterima.</li><li><b>Di outlet.</b> Staf menimbang dan menerbitkan nota.</li><li><b>Diproses.</b> Cuci, keringkan, lipat dan cek paket.</li><li><b>Siap.</b> Pelanggan mengambil atau kurir mengantar. Jika gagal antar, simpan paket lalu atur ulang jadwal.</li><li><b>Selesai.</b> Catat serah terima dan hentikan pengingat.</li></ol>
+<section class="grid"><div><small>01 / Penerimaan</small><h2>Satu tas, satu label</h2>
+<p>Admin mencari pelanggan lewat nomor HP, memilih cara masuk dan cara pulang secara terpisah, lalu mencatat jadwal bila perlu. Contohnya, kurir menjemput dan pelanggan mengambil sendiri.</p>
+<p>Petugas mencocokkan nomor pesanan dan jumlah tas di tiap serah terima. Jika ada dua tas, tandai 1/2 dan 2/2. Kurir mencatat waktu jemput. Staf outlet mengonfirmasi penerimaan sebelum menimbang.</p></div>
+<article><small>Contoh nota · LD-1042</small><h2>Rp38.000</h2><p>4 kg × Rp8.000 + Rp6.000 antar-jemput</p><p>Ditimbang Senin, 10.00 WIB<br>Estimasi siap Selasa, 10.00 WIB<br>Belum dibayar · Sisa Rp38.000</p><p><b>Asumsi simulasi</b> · Reguler 24 jam, berat aktual, tanpa minimum, Rp3.000 per perjalanan. Waktu antar disepakati terpisah.</p></article></section>
+<section><small>02 / Aturan otomasi</small><h2>Siapa yang perlu bertindak?</h2>
+<div class="row titles"><b>Pemicu</b><b>Di outlet</b><b>Untuk pelanggan</b></div>
+<div class="row"><b>Jemput dikonfirmasi</b><p data-label="Outlet">Buat tugas kurir dan nomor label. Ingatkan kurir 30 menit sebelum jadwal.</p><p data-label="Pelanggan">Kirim nomor pesanan, alamat singkat dan rentang waktu jemput. Belum ada tagihan.</p></div>
+<div class="row"><b>Berat dikonfirmasi</b><p data-label="Outlet">Hitung biaya dan tenggat dari waktu timbang. Buat satu nota. Simpan harga yang berlaku saat transaksi.</p><p data-label="Pelanggan">Kirim nota berisi berat, tarif, ongkos, total, sisa tagihan dan estimasi siap.</p></div>
+<div class="row"><b>Sisa waktu ≤ 2 jam</b><p data-label="Outlet">Naikkan pesanan yang belum siap ke urutan teratas. Saat terlambat, beri tahu pemilik.</p><p data-label="Pelanggan">Admin mengecek penyebab dan menetapkan waktu baru sebelum memberi kabar.</p></div>
+<div class="row"><b>Cucian siap</b><p data-label="Outlet">Hentikan pengingat cuci. Untuk pengantaran, buat tugas konfirmasi jadwal.</p><p data-label="Pelanggan">Jika ambil sendiri, beri tahu lokasi dan jam buka. Jika diantar, minta konfirmasi waktu.</p></div>
+<div class="row"><b>Belum ada respons</b><p data-label="Outlet">Setelah 24 jam, cek ulang status dan balasan. Ingatkan satu kali, lalu serahkan ke admin.</p><p data-label="Pelanggan">Tanyakan waktu ambil atau antar. Lewati bila sudah dibalas, terjadwal, dibatalkan atau diserahkan.</p></div>
+<div class="row"><b>Serah terima</b><p data-label="Outlet">Catat penerima, waktu dan petugas. Hentikan pesan pengambilan. Pisahkan tagihan tersisa dari pekerjaan kurir.</p><p data-label="Pelanggan">Kirim bukti serah terima. Bukti lunas hanya terbit setelah pembayaran terverifikasi.</p></div></section>
+<section class="grid"><div><small>03 / Kendali staf</small><h2>Perubahan status</h2><p>Petugas menandai setiap langkah fisik. Jam yang lewat hanya memicu peringatan. Jika hasil pemeriksaan belum sesuai, kembalikan ke tahap yang perlu diulang dan catat alasannya.</p><p>Kurir hanya melihat tugasnya. Admin bisa mengoreksi berat dengan alasan dan menerbitkan revisi nota. Pemilik melihat riwayat perubahan, tenggat terlewat dan tagihan tersisa.</p></div>
+<div><small>04 / Komunikasi</small><h2>Follow-up WhatsApp</h2><p>Mulai dengan draf yang dicek admin. Untuk pengiriman otomatis, hubungkan WhatsApp Business Platform, simpan persetujuan penerima dan batasi jam kirim.</p><p>Sebelum mengirim, periksa status terbaru. Gunakan satu kunci per pesanan, peristiwa dan revisi. Catat hasil pengiriman. Pesan gagal masuk antrean admin tanpa menghambat pekerjaan.</p></div></section>
+<section><small>05 / Struktur data web</small><h2>Nomor pesanan sebagai penghubung</h2>
+<div class="row"><b>Pelanggan → Pesanan</b><p>Satu pelanggan bisa memiliki beberapa pesanan. Salin alamat dan tarif saat order dibuat.</p><p>Pesanan menyimpan berat dalam gram, biaya dalam rupiah, tenggat dan tahap kerja.</p></div>
+<div class="row"><b>Pesanan → Riwayat</b><p>Setiap perubahan menyimpan tahap lama dan baru, waktu, petugas dan alasan koreksi.</p><p>Tugas jemput dan antar menyimpan jenis, slot waktu, kurir, percobaan dan hasil.</p></div>
+<div class="row"><b>Pesanan → Nota</b><p>Satu versi nota aktif. Server menghitung ulang harga dan saldo dari pembayaran terverifikasi.</p><p>Setiap notifikasi merujuk ke pesanan dan versi terkait. Simpan waktu, tujuan, pemicu dan hasil.</p></div></section>
+<p><b>Konfirmasi dengan pemilik</b> · Minimum dan pembulatan kiloan, ongkos per zona, jam operasional, batas waktu, cara bayar dan aturan serah terima jika belum lunas.</p>
+</main></body></html>

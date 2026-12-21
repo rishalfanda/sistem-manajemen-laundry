@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilas · Dasbor laundry</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#10100e;--soft:#625f59;--line:#e8e6e1;--sun:#f9da79;--mint:#c6e5d9;--warm:#f3f1eb}
+body{margin:0;color:var(--ink);background:var(--warm);font:15px/1.46 "Segoe UI",Arial,sans-serif}
+button,a,input,select,textarea{font:inherit;color:inherit}button,a{touch-action:manipulation}
+button{border:0;background:none;cursor:pointer;padding:0;text-align:left}a{text-decoration:none}
+:focus-visible{outline:3px solid #397454;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3,.logo{letter-spacing:-.04em;line-height:1.12}
+h1{font-size:36px}h2{font-size:23px}h3{font-size:19px}small,.muted{color:var(--soft);font-size:13px}
+.shell{max-width:1010px;margin:44px auto;display:grid;grid-template-columns:192px minmax(0,1fr);gap:40px;padding:0 24px}
+aside{position:sticky;top:44px;align-self:start;padding-top:12px}
+.logo,.flex,nav button,.pair,.btn,.link{display:flex;align-items:center;gap:10px}
+.logo{font-size:30px;font-weight:800;letter-spacing:-1.6px;padding:0 12px}
+.logo svg{width:37px;height:37px}
+nav{display:grid;gap:6px;margin:46px 0 40px}
+nav button,.link{padding:13px 14px;border-radius:14px;font-weight:600;font-size:15px;color:#4f4d47}
+nav button:hover,.link:hover{background:#e9e6de}nav button[aria-current]{background:white;color:black}
+.count{margin-left:auto;font-size:12px;background:var(--sun);min-width:22px;text-align:center;border-radius:12px;padding:2px}
+svg{flex:none;display:block}.link{font-size:14px;border-top:1px solid #d8d5ce;border-radius:0}
+main{border:1px solid #e5e2da;border-radius:28px;background:white;padding:36px 40px;min-height:680px;box-shadow:0 5px 20px #352a1505}
+.pair{justify-content:space-between}.heading{min-height:108px;margin-bottom:24px}
+.heading p{margin-top:9px;font-size:14px}.heading svg{width:150px;height:auto}
+.banner{display:flex;align-items:center;background:#fff0bd;border-radius:16px;overflow:hidden;width:100%;gap:18px;padding-right:20px;margin-bottom:18px}
+.art{background:#f8d86b;align-self:stretch;display:grid;place-items:center;width:23%;flex:none}
+.banner>span:nth-child(2){flex:1;padding:18px 0;min-width:0;overflow-wrap:anywhere}.banner strong{display:block;font-size:18px;letter-spacing:-.45px;line-height:1.25}
+.banner small{display:block;color:#4e4531;margin-top:4px}
+.btn{justify-content:center;background:var(--ink);color:white;font-weight:600;border-radius:30px;min-height:48px;padding:11px 22px;width:100%;text-align:center}
+.btn:hover{background:#33322e}.second{background:white;color:var(--ink);border:1px solid #ceccc7}.second:hover{background:var(--warm)}
+.section{margin:32px 0 16px}.text{font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.list{display:grid;gap:12px}.order{border-radius:16px;border:1px solid var(--line);padding:18px;display:flex;gap:16px;align-items:center;width:100%;box-shadow:0 2px 7px #42341b07}
+.order:hover,.banner:hover{outline:1px solid #aea99d}.info{flex:1;min-width:0;display:grid;gap:2px;overflow-wrap:anywhere}
+.info strong{font-size:18px;letter-spacing:-.45px}.tag{display:inline-block;border-radius:20px;padding:6px 12px;font-weight:600;font-size:12px;background:var(--sun);text-align:center}
+.done{background:var(--mint)}.late{color:#9a3b22;font-weight:600}
+footer{margin-top:30px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:12px;justify-content:space-between;color:var(--soft);font-size:13px}
+footer a{text-decoration:underline}dialog{color:inherit;border:none;padding:28px;border-radius:24px;max-height:92dvh;width:min(500px,94vw);overflow-wrap:anywhere}
+dialog::backdrop{background:#211e1759}dialog header{margin-bottom:18px}dialog h2{margin:6px 0}.close{padding:9px;background:var(--warm);border-radius:50%}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;flex:1;min-width:0}
+input,select,textarea{width:100%;border:1px solid #d9d6ce;border-radius:11px;background:white;padding:11px;font-weight:400;min-width:0;font-size:16px}
+.stack{display:grid;gap:14px}.box{padding:16px;background:#f7f6f2;border-radius:14px;display:grid;gap:9px}
+.steps{display:flex;gap:5px;margin:6px 0 2px}.steps span{height:5px;background:#eae8e1;flex:1;border-radius:3px}.steps .filled{background:#efc447}.steps .ready{background:#81bda9}
+.receipt{border:1px solid var(--line);border-radius:14px;padding:16px}.receipt .pair{margin:5px 0;font-size:14px}.receipt .total{border-top:1px dashed #c8c6bf;font-size:18px;margin-top:12px;padding-top:12px}
+[hidden]{display:none!important}textarea{resize:vertical;font-size:14px}#search{margin-bottom:20px}#empty{padding:32px 4px;color:var(--soft)}
+@media(max-width:850px){
+.shell{display:block;margin:0 auto;max-width:740px;padding:16px 12px 100px}aside{position:static;padding:0}.logo{font-size:25px;padding:6px 8px 20px}.logo svg{width:31px;height:31px}
+.link{position:absolute;top:13px;right:14px;border:0}nav{position:fixed;bottom:0;left:0;right:0;z-index:2;display:flex;justify-content:space-around;background:#fff;border-top:1px solid var(--line);margin:0;padding:8px 4px max(10px,env(safe-area-inset-bottom));gap:0}
+nav button{flex-direction:column;gap:5px;padding:7px 4px;font-size:11px;width:20%;position:relative}nav button[aria-current]{background:#fff1bb}.count{position:absolute;right:9%;top:0;min-width:16px;font-size:10px}
+main{padding:26px 20px;min-height:66vh;border-radius:22px}.heading{min-height:80px;margin-bottom:18px}.heading svg{width:100px}h1{font-size:29px}.heading p{font-size:13px}
+}
+@media(max-width:550px){
+.banner{gap:10px;padding-right:10px}.art{width:21%}.art svg{width:100%;height:auto}.banner strong{font-size:15px}.banner small,.info small{font-size:12px}.banner>span:nth-child(2){padding:13px 0}
+.order{display:grid;grid-template-columns:24px 1fr 16px;gap:6px 12px;padding:14px}.order svg:first-child{width:24px}.order .tag{grid-column:2;justify-self:start;padding:4px 10px}.order svg:last-child{grid-row:1;grid-column:3}
+.info strong{font-size:17px}h2{font-size:20px}.text{font-size:13px}.section{margin-top:26px}dialog{padding:20px}footer{flex-wrap:wrap}
+}
+@media(max-width:370px){.heading svg{width:70px}main{padding:20px 14px}.fields{display:grid}}
+@media print{body{background:white}.shell,dialog header,dialog .stack>:not(.receipt){display:none}dialog{position:static;width:100%;max-height:none;margin:0}dialog::backdrop{background:white}}
+
+.gate{margin:9vh auto;padding:32px;width:min(440px,94%);background:#fff;border-radius:24px;display:grid;gap:18px}
+.gate .logo{padding:0}.gate h2{font-size:28px}
+#flash{margin-bottom:14px}button:disabled{opacity:.55;cursor:wait}
+details{font-size:14px}summary{cursor:pointer;font-weight:600;padding:8px 0}
+footer{flex-wrap:wrap;align-items:center}footer button{text-decoration:underline}
+@media(max-width:450px){.gate{padding:22px;margin:20px auto}}
+</style>
+</head>
+<body>
+<section id="gate" class="gate">
+<div class="logo">Bilas</div>
+<h2 id="gateTitle">Buka dasbor laundry</h2>
+<p id="gateInfo" class="muted">Jalankan Mulai Bilas.cmd, lalu buka <a class="text" href="http://127.0.0.1:18745/">dasbor lokal</a>.</p>
+<form hidden id="auth" class="stack"></form><p role="alert" class="late" id="gateError"></p>
+</section>
+<div class="shell" id="shell" hidden>
+<aside>
+<div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="12" fill="#10100e"/><path d="M9 22q5-7 11-2t11-2a11 11 0 0 1-22 4" fill="#f9da79"/><circle cx="15" cy="12" r="3" fill="#fff"/><circle cx="24" cy="14" r="2" fill="#fff"/></svg>Bilas</div>
+<nav aria-label="Menu utama" id="nav"></nav>
+<a class="link" href="skema-laundry.html">Skema alur ↗</a>
+</aside>
+<main>
+<div class="pair heading"><div><h1 id="title"></h1><p id="desc" class="muted"></p></div>
+<svg viewBox="0 0 160 120" fill="none" stroke="#131311" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 109h144M21 85Q16 64 8 64q0 16 13 21Q10 51 24 44q7 12-3 41 10-24 19-20-2 14-19 20" fill="#c6e5d9"/>
+<path d="M10 86h24l-3 23H14Z" fill="white"/><path d="M15 92h13"/>
+<rect x="47" y="22" width="74" height="87" rx="6" fill="#fff"/><path d="M47 42h74"/><rect x="55" y="29" width="20" height="6" rx="2" fill="#ffe180"/><circle cx="109" cy="32" r="4"/><path d="M90 32h2m4 0h2"/>
+<circle cx="84" cy="74" r="25" fill="#f9da79"/><circle cx="84" cy="74" r="19" fill="#fff"/>
+<path d="M66 76q8-7 17-1t19-1a18 18 0 0 1-36 2Z" fill="#b2d5ca"/><path d="M73 68q2-5 8-6"/>
+<path d="M56 22q-4-7 2-9h36q3 3 0 9m-32-9q-4-8 4-8h26q6 0 4 8Z" fill="#ffdf77"/><path d="M62 18h8M67 9h7"/>
+<path d="M112 87q1-15 14-10 9-13 17 3l4 9" fill="#c6e5d9"/><path d="M105 87h47l-5 22h-37Z" fill="#ffdf77"/><path d="M115 93l1 10m8-10v10m8-10v10m9-10-1 10M132 36l3-8 3 8 7 3-7 3-3 8-3-8-7-3Z" fill="#f9da79"/>
+<circle cx="147" cy="58" r="4"/><circle cx="116" cy="11" r="4"/>
+</svg></div>
+<p id="flash" role="status" class="late" hidden></p><div id="hero"></div>
+<button class="btn" id="new"><span aria-hidden="true">＋</span> Pesanan baru</button>
+<div class="pair section"><h2 id="label"></h2><button class="text" id="more">Lihat semua</button></div>
+<input type="search" id="search" placeholder="Cari nama, nomor HP, atau pesanan" aria-label="Cari nama, nomor HP, atau pesanan" hidden>
+<div id="list" class="list" aria-live="polite"></div>
+<footer><button id="settings">Pengaturan outlet</button><button id="logout">Keluar</button><a href="skema-laundry.html">Lihat skema</a></footer>
+</main></div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<script src="app.js"></script></body></html>
